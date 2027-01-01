@@ -1,0 +1,23 @@
+# The public source snapshot excludes artwork and recordings with unconfirmed
+# redistribution rights. These rules apply to git archive, not to git push.
+/res/app.ico export-ignore
+/res/app-icon.png export-ignore
+/res/sinister-thumb.png export-ignore
+/assets/**/*.png export-ignore
+/test-assets export-ignore
+/docs/STABILIZATION.md export-ignore
+
+# Preserve the publisher's notices verbatim, including upstream whitespace.
+/third_party/webview2/LICENSE.txt -text -whitespace
+/third_party/webview2/NOTICE.txt -text
+
+/third_party/webview2/WebView2.h -text -whitespace
+*.dll binary
+*.ttf binary
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.md text eol=lf
+.gitignore text eol=lf
+*.py text eol=lf
